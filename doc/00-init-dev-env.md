@@ -17,18 +17,6 @@
 > 他の環境(macOS, Linux)は読み替えて準備をしてください。
 > なお、ローカル環境 か 仮想環境 か については問いません。
 
-> [!IMPORTANT]  
-> 開発環境はWSLを利用するため「仮想化が有効」な環境が必要です。
-> Azure VM を利用する場合、docsを確認の上、機能サポートとして **「入れ子になった仮想化」がサポートされたシリーズ** を利用します。
-> 
-> 例:
-> - [Dsv4 シリーズ](https://learn.microsoft.com/ja-jp/azure/virtual-machines/sizes/general-purpose/dsv4-series)
->     - Standard_D4s_v4
->     - Standard_D8s_v4
-> - [Dsv5 シリーズ](https://learn.microsoft.com/ja-jp/azure/virtual-machines/sizes/general-purpose/dsv5-series)
->     - Standard_D4s_v5
->     - Standard_D8s_v5
-
 
 ## WSLインストール
 
